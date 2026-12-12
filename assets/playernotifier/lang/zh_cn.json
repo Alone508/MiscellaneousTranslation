@@ -1,0 +1,66 @@
+{
+    "playernotifier.midnightconfig.title": "玩家雷达配置",
+    "playernotifier.midnightconfig.all": "通用",
+
+    "playernotifier.midnightconfig.visuals": "视觉效果",
+
+    "playernotifier.midnightconfig.showChat": "显示聊天提醒",
+    "playernotifier.midnightconfig.showChat.tooltip": "当有玩家进入你的区块时，在聊天中显示提醒。",
+
+    "playernotifier.midnightconfig.showHUD": "显示HUD提醒",
+    "playernotifier.midnightconfig.showHUD.tooltip": "当有玩家进入你的区块时，在快捷栏上方显示提醒。",
+
+    "playernotifier.midnightconfig.showDisplayNames": "显示显示名称",
+    "playernotifier.midnightconfig.showDisplayNames.tooltip": "显示显示名称而非玩家的实际用户名。\n通常这不会有太大变化，但可能会通过在用户名后添加点来显示使用了昵称或Geyser的玩家。",
+
+    "playernotifier.midnightconfig.audio": "音频",
+
+    "playernotifier.midnightconfig.playSound": "播放提醒音效",
+    "playernotifier.midnightconfig.playSound.tooltip": "当有玩家进入你的区块时，播放提醒音效。",
+
+    "playernotifier.midnightconfig.timesToPlaySound": "音效播放次数",
+    "playernotifier.midnightconfig.timesToPlaySound.tooltip": "提醒“叮”声将播放的次数。",
+
+    "playernotifier.midnightconfig.soundInterval": "提醒音效间隔",
+    "playernotifier.midnightconfig.soundInterval.tooltip": "每次“叮”声之间等待的时间，以 §9游戏刻§r 为单位。\n\n将秒数乘以20即可得到游戏刻数。",
+
+    "playernotifier.midnightconfig.soundVolume": "提醒音效音量",
+    "playernotifier.midnightconfig.soundVolume.tooltip": "每个“叮”声的音量百分比。",
+
+    "playernotifier.midnightconfig.soundPitch": "提醒音效音调",
+    "playernotifier.midnightconfig.soundPitch.tooltip": "每个“叮”声的音调百分比。",
+
+    "playernotifier.playerEnteredChunks": "%s正在你的附近游荡！",
+
+    "playernotifier.blacklist.added": "已将 %s 添加到黑名单。",
+    "playernotifier.blacklist.removed": "已将 %s 从黑名单移除。",
+    "playernotifier.blacklist.not_found": "玩家 %s 不存在。",
+    "playernotifier.blacklist.uuid_added": "已将 UUID %s 添加到黑名单。",
+    "playernotifier.blacklist.uuid_removed": "已将 UUID %s 从黑名单移除。",
+    "playernotifier.blacklist.invalid_uuid": "无效的UUID格式。请确保UUID使用连字符分隔。",
+    "playernotifier.blacklist.already": "该玩家已在黑名单中。未做任何更改。",
+    "playernotifier.blacklist.not": "该玩家已不在黑名单中。未做任何更改。",
+    "playernotifier.blacklist.uuid_already": "该UUID已在黑名单中。未做任何更改。",
+    "playernotifier.blacklist.uuid_not": "该UUID已不在黑名单中。未做任何更改。",
+
+    "playernotifier.whitelist.added": "已将 %s 添加到白名单。",
+    "playernotifier.whitelist.removed": "已将 %s 从白名单移除。",
+    "playernotifier.whitelist.not_found": "玩家 %s 不存在。",
+    "playernotifier.whitelist.uuid_added": "已将 UUID %s 添加到白名单。",
+    "playernotifier.whitelist.uuid_removed": "已将 UUID %s 从白名单移除。",
+    "playernotifier.whitelist.invalid_uuid": "无效的UUID格式。请确保UUID使用连字符分隔。",
+    "playernotifier.whitelist.already": "该玩家已在白名单中。未做任何更改。",
+    "playernotifier.whitelist.not": "该玩家已不在白名单中。未做任何更改。",
+    "playernotifier.whitelist.uuid_already": "该UUID已在白名单中。未做任何更改。",
+    "playernotifier.whitelist.uuid_not": "该UUID已不在白名单中。未做任何更改。",
+
+    "playernotifier.mode.blacklist": "雷达模式当前设置为黑名单模式",
+    "playernotifier.mode.whitelist": "雷达模式当前设置为白名单模式",
+    "playernotifier.mode.set.blacklist": "雷达模式现已设置为黑名单模式",
+    "playernotifier.mode.set.whitelist": "雷达模式现已设置为白名单模式",
+    "playernotifier.mode.already_blacklist": "雷达模式已设置为黑名单模式",
+    "playernotifier.mode.already_whitelist": "雷达模式已设置为白名单模式",
+
+    "playernotifier.toggle.true": "雷达现已启用",
+    "playernotifier.toggle.false": "雷达现已禁用"
+}

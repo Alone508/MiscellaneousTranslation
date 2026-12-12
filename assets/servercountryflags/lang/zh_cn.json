@@ -1,0 +1,70 @@
+{
+  "servercountryflags.locationInfo.unknown": "（未知）",
+  "servercountryflags.locationInfo.cooldown": "（API 冷却中）",
+  "servercountryflags.locationInfo.distance": "距离约 %d %s",
+  "servercountryflags.locationInfo.km": "公里",
+  "servercountryflags.locationInfo.mi": "英里",
+  "servercountryflags.locationInfo.isp": "ISP：%s",
+  "servercountryflags.servermap.title": "服务器地图",
+  "servercountryflags.servermap.home": "你的位置",
+
+  "servercountryflags.config.category.border": "边框",
+  "servercountryflags.config.category.preferences": "偏好设置",
+  "servercountryflags.config.category.locale": "区域设置",
+
+  "servercountryflags.config.header": "服务器国家旗帜配置",
+
+  "servercountryflags.config.field.flagPosition.name": "旗帜位置",
+  "servercountryflags.config.field.flagPosition.description": "更改旗帜的位置。可用选项：left、right、behindName、bottomRight、tooltipServerName、tooltipPing",
+  "servercountryflags.config.field.flagPosition.value.behindName": "名称后方",
+  "servercountryflags.config.field.flagPosition.value.left": "左侧",
+  "servercountryflags.config.field.flagPosition.value.right": "右侧",
+  "servercountryflags.config.field.flagPosition.value.bottomRight": "右下角",
+  "servercountryflags.config.field.flagPosition.value.tooltipServerName": "提示框（服务器名称）",
+  "servercountryflags.config.field.flagPosition.value.tooltipPing": "提示框（延迟）",
+
+  "servercountryflags.config.field.flagBorder.name": "旗帜边框",
+  "servercountryflags.config.field.flagBorder.description": "在旗帜周围显示边框",
+
+  "servercountryflags.config.field.borderColor.name": "边框颜色",
+  "servercountryflags.config.field.borderColor.description": "旗帜周围的边框颜色",
+
+  "servercountryflags.config.field.reloadOnRefresh.name": "刷新时重新加载",
+  "servercountryflags.config.field.reloadOnRefresh.description": "服务器列表刷新时强制重新加载旗帜",
+
+  "servercountryflags.config.field.showDistance.name": "显示距离",
+  "servercountryflags.config.field.showDistance.description": "将鼠标悬停在旗帜上时，显示服务器与你之间的大致距离",
+
+  "servercountryflags.config.field.useKm.name": "使用公里",
+  "servercountryflags.config.field.useKm.description": "使用公里而非英里",
+
+  "servercountryflags.config.field.forceEnglish.name": "强制使用英语",
+  "servercountryflags.config.field.forceEnglish.description": "强制 API 结果显示英语，而非你的游戏内语言",
+
+  "servercountryflags.config.field.displayUnknownFlag.name": "显示未知旗帜",
+  "servercountryflags.config.field.displayUnknownFlag.description": "在我们尚无该服务器数据时显示未知旗帜",
+
+  "servercountryflags.config.field.displayCooldownFlag.name": "显示冷却旗帜",
+  "servercountryflags.config.field.displayCooldownFlag.description": "当 API 处于冷却状态时显示超时旗帜",
+
+  "servercountryflags.config.field.showDistrict.name": "显示地区",
+  "servercountryflags.config.field.showDistrict.description": "同时显示位置所在的地区（如果有）",
+
+  "servercountryflags.config.field.showISP.name": "显示 ISP",
+  "servercountryflags.config.field.showISP.description": "显示主机的 ISP（如果有）",
+
+  "servercountryflags.config.field.mapButton.name": "地图按钮",
+  "servercountryflags.config.field.mapButton.description": "在服务器列表中显示一个打开服务器地图的地图按钮",
+
+  "servercountryflags.config.field.mapButtonRight.name": "地图按钮位于右侧",
+  "servercountryflags.config.field.mapButtonRight.description": "决定地图按钮应位于右侧还是左侧",
+
+  "servercountryflags.config.field.showHomeOnMap.name": "在地图上显示你的位置",
+  "servercountryflags.config.field.showHomeOnMap.description": "在服务器地图上同时显示你的位置",
+
+  "servercountryflags.config.field.resolveRedirects.name": "解析 SRV 重定向",
+  "servercountryflags.config.field.resolveRedirects.description": "使用重定向后的 IP（如果存在），而不仅仅是解析出的 IP",
+
+  "servercountryflags.config.field.serverBrowserIntegration.name": "与服务器浏览器集成",
+  "servercountryflags.config.field.serverBrowserIntegration.description": "如果安装了 Server Browser 模组，则在其列表中显示旗帜"
+}

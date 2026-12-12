@@ -1,0 +1,191 @@
+{
+  "particular.configuration.title": "Particular 配置",
+
+  "particular.configuration.general": "常规设置",
+  "particular.configuration.general.tooltip": "Particular 的主要配置选项",
+
+  "particular.configuration.section.particular-common.toml": "Particular 设置",
+  "particular.configuration.section.particular-common.toml.button": "配置",
+
+  "particular.configuration.waterSplash": "水花",
+  "particular.configuration.waterSplash.tooltip": "当实体落入水中时启用水花粒子",
+
+  "particular.configuration.cascades": "水流瀑布",
+  "particular.configuration.cascades.tooltip": "为流动的水启用瀑布粒子",
+
+  "particular.configuration.waterfallSpray": "瀑布水雾",
+  "particular.configuration.waterfallSpray.tooltip": "在瀑布底部启用喷雾粒子",
+
+  "particular.configuration.fireflies": "萤火虫",
+  "particular.configuration.fireflies.tooltip": "在夜晚的合适生物群系中启用萤火虫粒子",
+
+  "particular.configuration.fallingLeaves": "落叶",
+  "particular.configuration.fallingLeaves.tooltip": "启用从树上飘落的树叶",
+
+  "particular.configuration.caveDust": "洞穴尘埃",
+  "particular.configuration.caveDust.tooltip": "启用洞穴中飘浮的尘埃粒子",
+
+  "particular.configuration.chestBubbles": "箱子气泡",
+  "particular.configuration.chestBubbles.tooltip": "启用从水下箱子中升起的气泡",
+
+  "particular.configuration.soulSandBubbles": "灵魂沙气泡",
+  "particular.configuration.soulSandBubbles.tooltip": "启用从水下灵魂沙中升起的气泡",
+
+  "particular.configuration.barrelBubbles": "木桶气泡",
+  "particular.configuration.barrelBubbles.tooltip": "启用从水下木桶中升起的气泡",
+
+  "particular.configuration.poppingBubbles": "气泡破裂",
+  "particular.configuration.poppingBubbles.tooltip": "在水面启用气泡破裂效果",
+
+  "particular.configuration.rainRipples": "雨滴涟漪",
+  "particular.configuration.rainRipples.tooltip": "启用雨水落入水面时的涟漪效果\n\n启用光影时自动禁用",
+
+  "particular.configuration.waterDripRipples": "滴水涟漪",
+  "particular.configuration.waterDripRipples.tooltip": "启用水滴落到水面时的涟漪效果\n\n启用光影时自动禁用",
+
+  "particular.configuration.cakeEatingParticles": "吃蛋糕粒子",
+  "particular.configuration.cakeEatingParticles.tooltip": "启用吃蛋糕时产生的粒子",
+
+  "particular.configuration.emissiveLavaDrips": "自发光岩浆滴落",
+  "particular.configuration.emissiveLavaDrips.tooltip": "启用发光的岩浆滴落粒子",
+
+  "particular.configuration.lavaSplash": "岩浆飞溅",
+  "particular.configuration.lavaSplash.tooltip": "当实体落入岩浆时启用岩浆飞溅粒子",
+
+  "particular.configuration.sableSplashes": "Sable 船只水花",
+  "particular.configuration.sableSplashes.tooltip": "为 Sable 子层级（船只、小船、载具）启用水花和尾迹粒子\n\n仅在安装了 Sable 时生效",
+
+  "particular.configuration.startTime": "开始时间",
+  "particular.configuration.startTime.tooltip": "萤火虫开始生成的游戏时间（刻）\n\n12000 = 日落（下午 6:00）\n范围：0 到 23999",
+
+  "particular.configuration.endTime": "结束时间",
+  "particular.configuration.endTime.tooltip": "萤火虫停止生成的游戏时间（刻）\n\n23000 = 深夜（晚上 11:00）\n范围：0 到 23999",
+
+  "particular.configuration.minTemp": "最低温度",
+  "particular.configuration.minTemp.tooltip": "萤火虫生成所需的最低生物群系温度\n\n0.5 = 温带气候\n范围：0.0 到 2.0",
+
+  "particular.configuration.maxTemp": "最高温度",
+  "particular.configuration.maxTemp.tooltip": "萤火虫生成所允许的最高生物群系温度\n\n0.99 = 温暖但不炎热\n范围：0.0 到 2.0",
+
+  "particular.configuration.canSpawnInRain": "雨天生成",
+  "particular.configuration.canSpawnInRain.tooltip": "允许萤火虫在雨天生成\n\n萤火虫通常会在下雨时躲藏起来",
+
+  "particular.configuration.dailyRandom": "每日随机",
+  "particular.configuration.dailyRandom.tooltip": "影响一天中萤火虫生成率的随机因素\n\n表示不同时段生成概率的数值列表",
+
+  "particular.configuration.grass": "草频率",
+  "particular.configuration.grass.tooltip": "靠近草方块时的生成频率修正系数\n\n范围：0.0 到 1.0",
+
+  "particular.configuration.tallGrass": "高草丛频率",
+  "particular.configuration.tallGrass.tooltip": "靠近高草丛时的生成频率修正系数\n\n范围：0.0 到 1.0",
+
+  "particular.configuration.flowers": "花频率",
+  "particular.configuration.flowers.tooltip": "靠近花时的生成频率修正系数\n\n范围：0.0 到 1.0",
+
+  "particular.configuration.tallFlowers": "高花频率",
+  "particular.configuration.tallFlowers.tooltip": "靠近高花时的生成频率修正系数\n\n范围：0.0 到 1.0",
+
+  "particular.configuration.customBlocks": "自定义方块频率",
+  "particular.configuration.customBlocks.tooltip": "靠近 spawnBlocks 中列出的方块时的生成频率修正系数\n\n范围：0.0 到 1.0",
+
+  "particular.configuration.biomes": "萤火虫生物群系",
+  "particular.configuration.biomes.tooltip": "萤火虫始终生成的生物群系，会绕过温度检查\n\n示例：minecraft:swamp",
+
+  "particular.configuration.spawnBlocks": "额外生成方块",
+  "particular.configuration.spawnBlocks.tooltip": "能够生成萤火虫的额外方块\n\n示例：tfc:plant/cattail",
+
+  "particular.configuration.biomeColors": "生物群系颜色",
+  "particular.configuration.biomeColors.tooltip": "按生物群系设置萤火虫的 RGB 十六进制色调\n\n格式：biomeId|RRGGBB\n示例：minecraft:swamp|FFD27F\n优先于颜色池",
+
+  "particular.configuration.colorPool": "颜色池",
+  "particular.configuration.colorPool.tooltip": "没有匹配的生物群系颜色时，为每只萤火虫随机选取的 RGB 十六进制颜色\n\n留空 = 使用内置的黄/蓝/红混合色\n格式：RRGGBB",
+
+  "particular.configuration.spawnChance": "生成几率",
+  "particular.configuration.spawnChance.tooltip": "生成几率的倒数\n\n数值越高 = 生成越不频繁",
+
+  "particular.configuration.spawnRipples": "生成涟漪",
+  "particular.configuration.spawnRipples.tooltip": "树叶落到水面时产生涟漪效果",
+
+  "particular.configuration.layFlatOnGround": "落地平躺",
+  "particular.configuration.layFlatOnGround.tooltip": "让树叶落地后平躺在地面上",
+
+  "particular.configuration.layFlatRightAngles": "直角平躺",
+  "particular.configuration.layFlatRightAngles.tooltip": "平躺时将树叶的旋转角度吸附到 90 度",
+
+  "particular.configuration.baseMaxAge": "基础最长寿命",
+  "particular.configuration.baseMaxAge.tooltip": "洞穴尘埃粒子的基础寿命（刻）\n\n200 刻 = 10 秒",
+
+  "particular.configuration.color": "颜色",
+  "particular.configuration.color.tooltip": "洞穴尘埃粒子的 RGB 颜色值\n\n0x808080 = 灰色\n范围：0x000000 到 0xFFFFFF",
+
+  "particular.configuration.fadeDuration": "淡出时长",
+  "particular.configuration.fadeDuration.tooltip": "尘埃粒子淡出所需的时间（刻）\n\n20 刻 = 1 秒",
+
+  "particular.configuration.maxAcceleration": "最大加速度",
+  "particular.configuration.maxAcceleration.tooltip": "尘埃粒子移动的最大加速度\n\n范围：0.0 到 1.0",
+
+  "particular.configuration.accelChangeChance": "加速度变化几率",
+  "particular.configuration.accelChangeChance.tooltip": "改变尘埃粒子加速度的几率倒数\n\n数值越高 = 变化越不频繁\n180 表示每刻有 1/180 的几率",
+
+  "particular.configuration.excludeBiomes": "排除的生物群系",
+  "particular.configuration.excludeBiomes.tooltip": "不会生成洞穴尘埃的生物群系 ID 列表\n\n格式：minecraft:biome_name",
+
+  "neoforge.configuration.uitext.section": "章节：%s",
+  "neoforge.configuration.uitext.sectiontext": "打开",
+
+  "particular.configuration.enabledEffects": "启用的效果",
+  "particular.configuration.enabledEffects.tooltip": "开启或关闭各种粒子效果",
+
+  "particular.configuration.advancedSettings": "高级设置",
+  "particular.configuration.advancedSettings.tooltip": "微调粒子的行为和外观",
+
+  "particular.configuration.fireflySettings": "萤火虫设置",
+  "particular.configuration.fireflySettings.tooltip": "配置萤火虫的生成条件和行为",
+
+  "particular.configuration.frequencyModifiers": "频率修正系数",
+  "particular.configuration.frequencyModifiers.tooltip": "控制萤火虫在不同植物附近生成的频繁程度",
+
+  "particular.configuration.customFluidsSettings": "自定义流体设置",
+
+  "particular.configuration.waterLikeFluids": "类水流体",
+  "particular.configuration.waterLikeFluids.tooltip": "在飞溅、雨滴涟漪和瀑布水雾效果中被视作原版水的流体 ID\n\n示例：tfc:river_water",
+
+  "particular.configuration.cascadeFluidPairs": "瀑布流体配对",
+  "particular.configuration.cascadeFluidPairs.tooltip": "会产生瀑布水流的“流动,源头”流体配对\n\n示例：mymod:flowing_water,mymod:water\nTFC 的流体不会产生瀑布，因为它们没有流动变体",
+
+  "particular.configuration.fallingLeavesSettings": "落叶设置",
+  "particular.configuration.fallingLeavesSettings.tooltip": "配置落叶粒子的行为",
+
+  "particular.configuration.caveDustSettings": "洞穴尘埃设置",
+  "particular.configuration.caveDustSettings.tooltip": "配置洞穴尘埃粒子的属性",
+
+  "particular.configuration.waterSplashSettings": "水花设置",
+  "particular.configuration.waterSplashSettings.tooltip": "配置水花粒子的行为",
+
+  "particular.configuration.minFallDistance": "最小下落距离",
+  "particular.configuration.minFallDistance.tooltip": "实体必须下落的最小距离（格）才会产生水花粒子\n\n0.0 = 始终产生水花\n范围：0.0 到 100.0",
+
+  "particular.configuration.smallDroplets": "小水花液滴",
+  "particular.configuration.smallDroplets.tooltip": "为小水花启用水滴粒子\n\n为轻柔入水增添视觉细节",
+
+  "particular.configuration.splashOpacity": "飞溅不透明度",
+  "particular.configuration.splashOpacity.tooltip": "水和岩浆飞溅粒子的不透明度\n\n0.75 = 透明度提高 25%\n范围：0.0 到 1.0",
+
+  "particular.configuration.softEntryParticles": "轻柔入水粒子",
+  "particular.configuration.softEntryParticles.tooltip": "轻柔入水时使用气泡和微小的下落水滴，而不是完整的水花粒子",
+
+  "particular.configuration.cuboidWaterfallSpray": "立方体瀑布水雾",
+  "particular.configuration.cuboidWaterfallSpray.tooltip": "瀑布水雾使用 1 体素大小的立方体粒子",
+
+  "particular.configuration.cuboidSplashDroplets": "立方体飞溅液滴",
+  "particular.configuration.cuboidSplashDroplets.tooltip": "飞溅液滴使用 1 体素大小的立方体粒子",
+
+  "particular.configuration.waterCuboidBiomeTint": "水立方体生物群系染色",
+  "particular.configuration.waterCuboidBiomeTint.tooltip": "使用当地生物群系的水色为立方体瀑布水雾染色",
+
+  "particular.configuration.waterCuboidColor": "水立方体颜色",
+  "particular.configuration.waterCuboidColor.tooltip": "禁用生物群系染色时，立方体瀑布水雾使用的备用 RGB 颜色\n\n0xFFFFFF = 白色\n范围：0x000000 到 0xFFFFFF",
+
+  "particular.configuration.lavaCuboidColor": "岩浆立方体颜色",
+  "particular.configuration.lavaCuboidColor.tooltip": "立方体岩浆液滴的 RGB 颜色\n\n0xFF681F = 橙色岩浆\n范围：0x000000 到 0xFFFFFF"
+}
